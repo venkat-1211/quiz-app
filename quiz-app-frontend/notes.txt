@@ -1,0 +1,25 @@
+# Create React app with Vite
+npm create vite@latest quiz-app-frontend -- --template react
+cd quiz-app-frontend
+
+# Install dependencies
+npm install axios react-query react-router-dom @tanstack/react-query
+npm install @mui/material @emotion/react @emotion/styled
+npm install @mui/icons-material
+npm install recharts
+npm install react-hook-form
+npm install react-hot-toast
+npm install date-fns
+npm install @reduxjs/toolkit react-redux
+npm install @mui/x-data-grid
+npm install framer-motion
+
+npm install jspdf jspdf-autotable
+npm install --save-dev @types/jspdf @types/jspdf-autotable
+npm install @hello-pangea/dnd
+npm install react-countup
+npm install react-csv
+npm install react-intersection-observer
+npm install react-papaparse
+npm install papaparse
+npm install use-debounce

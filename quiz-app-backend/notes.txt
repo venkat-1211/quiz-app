@@ -1,0 +1,7 @@
+composer require laravel/sanctum
+composer require laratrust/laratrust  // composer require santigarcor/laratrust
+composer require darkaonline/l5-swagger
+composer require predis/predis
+composer require maatwebsite/excel
+composer require spatie/laravel-query-builder
+composer require barryvdh/laravel-ide-helper --dev
